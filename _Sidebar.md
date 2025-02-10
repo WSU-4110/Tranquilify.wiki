@@ -1,8 +1,6 @@
 ## Home page
 * [Home]
 
-
-
 ## Sprint Plans
 * [Sprint 1]
 
