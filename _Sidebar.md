@@ -11,8 +11,8 @@
 * [Sprint 2 Retrospective]
 
 ## Meeting Minutes
-[SRS Meeting Minutes]
-[Scrum Meeting Minutes]
+* [SRS Meeting Minutes]
+* [Scrum Meeting Minutes]
 
 
 [Home]: https://github.com/WSU-4110/Tranquilify/wiki/Home
