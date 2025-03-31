@@ -21,5 +21,5 @@
 [Sprint 3]: https://github.com/WSU-4110/Tranquilify/wiki/Sprint-3
 [Sprint 1 Retrospective]: https://github.com/WSU-4110/Tranquilify/wiki/Sprint-1-Retrospective
 [Sprint 2 Retrospective]: https://github.com/WSU-4110/Tranquilify/wiki/Sprint-2-Retrospective
-[SRS Meeting Minutes]: [Scrum Meeting Minutes]: https://github.com/WSU-4110/Tranquilify/wiki/SRS-Meeting-Minutes
+[SRS Meeting Minutes]: https://github.com/WSU-4110/Tranquilify/wiki/SRS-Meeting-Minutes
 [Scrum Meeting Minutes]: https://github.com/WSU-4110/Tranquilify/wiki/Scrum-Meeting-Minutes
